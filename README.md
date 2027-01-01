@@ -136,3 +136,11 @@ A predefined digit-to-segment lookup table converts
 numeric values into their corresponding segment patterns.
 
 The decimal point can also be enabled independently.
+
+## Documentation
+
+The TM1637 and ESP32 datasheet used during the development
+of this project is available below.
+
+- [TM1637 Datasheet (PDF)](datasheets/TM1637.pdf)
+- [ESP32 Datasheet (PDF)](datasheets/esp32-wroom-32d_esp32-wroom-32u_datasheet_en.pdf)
